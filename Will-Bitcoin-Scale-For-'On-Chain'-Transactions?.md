@@ -13,9 +13,7 @@ This option would also entail business-to-business user 'bank account' partnersh
 The consumers, in such a system, will be provided regular 'invoices' that indicate not only what they recently purchased, but the balance of their business 'bank' accounts. 
 
 # The Third Option: Technical
-The third possibility is that of businesses, merchants and users increasingly adopting 'second layer' technologies such as lightning.
-
-But beyond the use of 'second layer' technologies, a 'decentralised' banking/shopping/merchant system that is 'wallet-integrated' may also prove to be immensely helpful.
+The third possibility is that of businesses, merchants and users increasingly adopting 'second layer' technologies such as lightning. But beyond the use of 'second layer' technologies, a 'decentralised' banking/shopping/merchant system that is 'wallet-integrated' may also prove to be immensely helpful.
 
 This third option, is what this project is aiming to achieve: a 'merchant-aware' Bitcoin wallet AND a 'user-aware' merchant system (with full support for total user anonymity). 
 
