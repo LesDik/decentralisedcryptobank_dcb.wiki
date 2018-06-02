@@ -10,11 +10,13 @@ The second possibility is that of every major business/cooperative 'becoming' a 
 
 This option would also entail business-to-business user 'bank account' partnerships that allow users to buy from multiple shops FROM a single business 'bank' account. This system will be strikingly similar to current options of business-specific credit-cards or 'token points' systems. But it will likely be primarily based more on debit ledgers rather than on credit ledgers (and be 'shared' without requiring a central bank). 
 
-The consumers, in such a system, will be provided regular 'invoices' that indicates not only what they recently purchased, but the balance of their business 'bank' accounts. 
+The consumers, in such a system, will be provided regular 'invoices' that indicate not only what they recently purchased, but the balance of their business 'bank' accounts. 
 
 # The Third Option: Technical
 The third possibility is that of businesses, merchants and users increasingly adopting 'second layer' technologies such as lightning.
 
 But beyond the use of 'second layer' technologies, a 'decentralised' banking/shopping/merchant system that is 'wallet-integrated' may also prove to be immensely helpful.
 
-This third option, is what this project is aiming to achieve: a 'merchant-aware' Bitcoin wallet AND a 'user-aware' merchant system (with full support for total user anonymity).
+This third option, is what this project is aiming to achieve: a 'merchant-aware' Bitcoin wallet AND a 'user-aware' merchant system (with full support for total user anonymity). 
+
+QR codes seem to be the current 'state of the art' in Wallet-Merchant integrations. But they are terrible ineffective in achieving an effective user-experience (e.g. the requirement of a 'second device' for payments) and an effective merchant-experience (e.g. knowing which products/services WHICH particular user ordered WITHOUT the need for user 'account-registration'). 
